@@ -1,5 +1,3 @@
-# Example: Use of “Host Switch Channel”
-
 ## Use Case
 
 Assume there are two machines, one (“alpha”) and two (“beta”), and both use common HID devices. You want to control both machines with the same HID devices, a mouse and a keyboard. Both must support `change host`, and the keyboard has keys for “Host Switch Channel's” to control attachment to host.
