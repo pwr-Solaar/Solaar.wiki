@@ -22,7 +22,7 @@ If your keyboard support divertable “Host Switch Channel” keys, running `sol
 ```
 
 
-Both machines must run `solaar` for the rules to work properly, and the version must be 1.1.4 or higher..
+Both machines must run `solaar` for the rules to work properly, and the version must be 1.1.4 or higher.
 
 ## Configuration
 
