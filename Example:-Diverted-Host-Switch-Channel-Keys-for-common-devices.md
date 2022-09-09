@@ -4,7 +4,7 @@ Assume there are two machines, one (“alpha”) and two (“beta”), and both 
 
 ## Prerequisite
 
-The keyboard _MX Keys_ has such keys that can be diverted, but not all keyboards has such divertable keys. In particular the keyboard _MX Mechanical Mini_ don't have divertable keys, even if it have “Host Switch Channel” keys.
+The keyboard _MX Keys_ has such keys that can be diverted, but not all keyboards has such divertable keys. In particular the keyboard _MX Mechanical Mini_ don't have divertable keys, even if it has “Host Switch Channel” keys.
 
 If your keyboard support divertable “Host Switch Channel” keys, running `solaar show` will give some variation of
 
