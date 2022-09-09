@@ -9,16 +9,17 @@ The keyboard _MX Keys_ has such keys that can be diverted, but not all keyboards
 If your keyboard support divertable “Host Switch Channel” keys, running `solaar show` will give some variation of
 
 ```text
-     Has 32 reprogrammable keys:
+     Has 24 reprogrammable keys:
          0: Host Switch Channel 1     , default: HostSwitch Channel 1        => HostSwitch Channel 1      
-             is FN, FN sensitive, analytics key events, pos:1, group:0, group mask:empty
+             nonstandard, divertable, persistently divertable, analytics key events, pos:0, group:0, group mask:empty
              reporting: default
          1: Host Switch Channel 2     , default: HostSwitch Channel 2        => HostSwitch Channel 2      
-             is FN, FN sensitive, analytics key events, pos:2, group:0, group mask:empty
-             reporting: default
+             nonstandard, divertable, persistently divertable, analytics key events, pos:0, group:0, group mask:empty
+             reporting: diverted
          2: Host Switch Channel 3     , default: HostSwitch Channel 3        => HostSwitch Channel 3      
-             is FN, FN sensitive, analytics key events, pos:3, group:0, group mask:empty
+             nonstandard, divertable, persistently divertable, analytics key events, pos:0, group:0, group mask:empty
              reporting: default
+         …
 ```
 
 
